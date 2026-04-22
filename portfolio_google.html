@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kiruthika Venkatesan — Web AI Product Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=Sora:wght@200;300;400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#09090b;--surface:#111113;--surface-2:#19191d;--surface-3:#222228;--border:#2a2a30;--text:#ededef;--text-muted:#7a7a86;--blue:#3b82f6;--blue-glow:rgba(59,130,246,0.15);--green:#22c55e;--green-glow:rgba(34,197,94,0.12);--amber:#f59e0b;--red:#ef4444;--purple:#a855f7;--mono:'IBM Plex Mono',monospace;--sans:'Sora',sans-serif}
+*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}body{background:var(--bg);color:var(--text);font-family:var(--sans);font-weight:300;line-height:1.7;overflow-x:hidden}::selection{background:var(--blue);color:#fff}
+.grain{position:fixed;top:0;left:0;width:100%;height:100%;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 512 512' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.025'/%3E%3C/svg%3E");pointer-events:none;z-index:9999}
+nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:16px 48px;display:flex;justify-content:space-between;align-items:center;backdrop-filter:blur(20px);background:rgba(9,9,11,0.85);border-bottom:1px solid var(--border)}nav .logo{font-family:var(--mono);font-size:14px;font-weight:600}nav .logo span{color:var(--blue)}nav ul{list-style:none;display:flex;gap:28px}nav a{color:var(--text-muted);text-decoration:none;font-size:12px;font-weight:400;letter-spacing:1.5px;text-transform:uppercase;transition:color .3s}nav a:hover{color:var(--blue)}
+.hero{min-height:100vh;display:flex;flex-direction:column;justify-content:center;padding:140px 48px 80px;position:relative;max-width:1200px;margin:0 auto}.hero::before{content:'';position:absolute;top:-100px;right:-200px;width:700px;height:700px;background:radial-gradient(circle,rgba(59,130,246,0.07) 0%,transparent 65%);pointer-events:none}.hero::after{content:'';position:absolute;bottom:0;left:-100px;width:500px;height:500px;background:radial-gradient(circle,rgba(168,85,247,0.05) 0%,transparent 65%);pointer-events:none}
+.hero-badge{display:inline-flex;align-items:center;gap:8px;font-family:var(--mono);font-size:11px;color:var(--green);background:var(--green-glow);border:1px solid rgba(34,197,94,0.2);padding:5px 16px;border-radius:100px;width:fit-content;margin-bottom:28px}.hero-badge .pulse{width:6px;height:6px;border-radius:50%;background:var(--green);animation:pulse 2s infinite}@keyframes pulse{0%,100%{opacity:1}50%{opacity:.3}}
+.hero h1{font-size:clamp(40px,5.5vw,72px);font-weight:700;line-height:1.08;max-width:850px;margin-bottom:28px;letter-spacing:-2px}.hero h1 .gradient{background:linear-gradient(135deg,var(--blue),var(--purple));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}.hero-sub{font-size:17px;color:var(--text-muted);max-width:600px;line-height:1.8;margin-bottom:56px;font-weight:300}
+.impact-bar{display:grid;grid-template-columns:repeat(5,1fr);gap:1px;background:var(--border);border-radius:16px;overflow:hidden}.impact-item{background:var(--surface);padding:24px 20px;text-align:center}.impact-item:first-child{border-radius:16px 0 0 16px}.impact-item:last-child{border-radius:0 16px 16px 0}.impact-num{font-family:var(--mono);font-size:28px;font-weight:600;background:linear-gradient(135deg,var(--text),var(--blue));-webkit-background-clip:text;-webkit-text-fill-color:transparent}.impact-label{font-size:11px;color:var(--text-muted);margin-top:4px;letter-spacing:.5px}
+section{padding:100px 48px;max-width:1200px;margin:0 auto}.section-chip{font-family:var(--mono);font-size:11px;color:var(--blue);letter-spacing:2px;text-transform:uppercase;margin-bottom:12px}.section-title{font-size:clamp(26px,3.5vw,44px);font-weight:700;line-height:1.15;margin-bottom:12px;letter-spacing:-1px}.section-desc{color:var(--text-muted);max-width:560px;font-size:15px;margin-bottom:56px;font-weight:300}
+.case-stack{display:flex;flex-direction:column;gap:16px}.case{background:var(--surface);border:1px solid var(--border);border-radius:20px;display:grid;grid-template-columns:300px 1fr;overflow:hidden;transition:border-color .4s,transform .3s}.case:hover{border-color:var(--blue);transform:translateY(-2px)}.case-visual{display:flex;align-items:center;justify-content:center;position:relative;padding:20px}.case:nth-child(1) .case-visual{background:linear-gradient(160deg,#0d1525,#111320)}.case:nth-child(2) .case-visual{background:linear-gradient(160deg,#0d1a12,#111813)}.case:nth-child(3) .case-visual{background:linear-gradient(160deg,#1a170d,#181611)}.case:nth-child(4) .case-visual{background:linear-gradient(160deg,#1a0d12,#181113)}
+.case-tag{position:absolute;top:14px;left:14px;font-family:var(--mono);font-size:9px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;padding:4px 10px;border-radius:6px}.tag-blue{color:var(--blue);background:var(--blue-glow);border:1px solid rgba(59,130,246,0.2)}.tag-green{color:var(--green);background:var(--green-glow);border:1px solid rgba(34,197,94,0.2)}.tag-amber{color:var(--amber);background:rgba(245,158,11,0.1);border:1px solid rgba(245,158,11,0.2)}.tag-red{color:var(--red);background:rgba(239,68,68,0.1);border:1px solid rgba(239,68,68,0.2)}
+.case-body{padding:32px;display:flex;flex-direction:column;justify-content:center}.case-body h3{font-size:19px;font-weight:600;margin-bottom:10px;line-height:1.3;letter-spacing:-.3px}.case-body p{color:var(--text-muted);font-size:13.5px;line-height:1.75;margin-bottom:18px;font-weight:300}.case-metrics{display:flex;gap:12px;flex-wrap:wrap}.m{background:var(--surface-2);border:1px solid var(--border);border-radius:10px;padding:10px 16px}.m strong{display:block;font-family:var(--mono);font-size:17px;font-weight:600}.m.m-blue strong{color:var(--blue)}.m.m-green strong{color:var(--green)}.m.m-amber strong{color:var(--amber)}.m.m-purple strong{color:var(--purple)}.m span{font-size:10px;color:var(--text-muted);letter-spacing:.3px}
+.code-section{padding:0 48px 60px;max-width:1200px;margin:0 auto}.code-block{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:28px 32px;font-family:var(--mono);font-size:13px;line-height:2;overflow-x:auto;position:relative}.code-block::before{content:'product_thinking.js';position:absolute;top:-1px;right:20px;font-family:var(--mono);font-size:10px;color:var(--text-muted);background:var(--surface);padding:4px 14px;border:1px solid var(--border);border-top:none;border-radius:0 0 8px 8px}.c{color:#4a5568}.k{color:#7c3aed}.s{color:#22c55e}.f{color:#60a5fa}.n{color:#f59e0b}
+.approach-bg{background:var(--surface);border-top:1px solid var(--border);border-bottom:1px solid var(--border)}.approach-bg>div{max-width:1200px;margin:0 auto;padding:100px 48px}.approach-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.a-card{background:var(--surface-2);border:1px solid var(--border);border-radius:16px;padding:32px;transition:border-color .3s,transform .3s;position:relative;overflow:hidden}.a-card:hover{border-color:var(--blue);transform:translateY(-2px)}.a-card::before{content:attr(data-num);position:absolute;top:-10px;right:16px;font-family:var(--mono);font-size:80px;font-weight:800;color:var(--surface-3);line-height:1;pointer-events:none}.a-card h3{font-size:15px;font-weight:600;margin-bottom:10px;position:relative;z-index:1}.a-card p{font-size:13px;color:var(--text-muted);line-height:1.75;font-weight:300;position:relative;z-index:1}
+.tech-wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}.t-pill{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:18px 16px;text-align:center;transition:border-color .3s,transform .3s}.t-pill:hover{border-color:var(--blue);transform:translateY(-1px)}.t-pill .t-name{font-size:13px;font-weight:500;margin-bottom:3px}.t-pill .t-cat{font-family:var(--mono);font-size:9px;color:var(--text-muted);letter-spacing:1px;text-transform:uppercase}
+/* EXPERIENCE TIMELINE */
+.exp-section{background:var(--surface);border-top:1px solid var(--border);border-bottom:1px solid var(--border)}.exp-section>div{max-width:1200px;margin:0 auto;padding:100px 48px}
+.timeline{position:relative;padding-left:32px}
+.timeline::before{content:'';position:absolute;left:7px;top:8px;bottom:8px;width:1px;background:var(--border)}
+.tl-item{position:relative;margin-bottom:36px}
+.tl-item:last-child{margin-bottom:0}
+.tl-item::before{content:'';position:absolute;left:-32px;top:6px;width:15px;height:15px;border-radius:50%;border:2px solid var(--blue);background:var(--bg)}
+.tl-item.active::before{background:var(--blue);box-shadow:0 0 12px var(--blue-glow)}
+.tl-header{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:6px;flex-wrap:wrap;gap:8px}
+.tl-title{font-size:16px;font-weight:600;letter-spacing:-.3px}
+.tl-company{color:var(--blue);font-weight:500}
+.tl-date{font-family:var(--mono);font-size:11px;color:var(--text-muted)}
+.tl-bullets{list-style:none;padding:0}
+.tl-bullets li{color:var(--text-muted);font-size:13px;line-height:1.7;margin-bottom:8px;padding-left:16px;position:relative;font-weight:300}
+.tl-bullets li::before{content:'→';position:absolute;left:0;color:var(--border)}
+/* EDUCATION */
+.edu-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.edu-card{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:28px;transition:border-color .3s}
+.edu-card:hover{border-color:var(--blue)}
+.edu-card .edu-school{font-size:16px;font-weight:600;margin-bottom:4px}
+.edu-card .edu-degree{font-size:13px;color:var(--text-muted);margin-bottom:8px;font-weight:300}
+.edu-card .edu-meta{display:flex;justify-content:space-between;align-items:center}
+.edu-card .edu-gpa{font-family:var(--mono);font-size:14px;font-weight:600;color:var(--green)}
+.edu-card .edu-date{font-family:var(--mono);font-size:11px;color:var(--text-muted)}
+.cert-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
+.cert-pill{font-family:var(--mono);font-size:11px;color:var(--text-muted);background:var(--surface-2);border:1px solid var(--border);padding:6px 14px;border-radius:100px;transition:border-color .3s}
+.cert-pill:hover{border-color:var(--blue);color:var(--text)}
+.contact{text-align:center;padding:120px 48px;position:relative}.contact::before{content:'';position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:600px;height:600px;background:radial-gradient(circle,rgba(59,130,246,0.06) 0%,transparent 60%);pointer-events:none}.contact h2{font-size:clamp(30px,4.5vw,52px);font-weight:700;margin-bottom:12px;letter-spacing:-1px;position:relative}.contact h2 .gradient{background:linear-gradient(135deg,var(--blue),var(--purple));-webkit-background-clip:text;-webkit-text-fill-color:transparent}.contact-links{display:flex;gap:16px;justify-content:center;margin-top:32px;position:relative}.contact-links a{color:var(--text);text-decoration:none;font-size:13px;font-weight:500;padding:12px 32px;border:1px solid var(--border);border-radius:100px;transition:all .3s}.contact-links a:hover{border-color:var(--blue);color:var(--blue);background:var(--blue-glow)}
+footer{text-align:center;padding:32px;border-top:1px solid var(--border);font-family:var(--mono);font-size:11px;color:var(--text-muted)}
+@keyframes fadeUp{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:translateY(0)}}.fade{animation:fadeUp .7s ease forwards}.d1{animation-delay:.1s;opacity:0}.d2{animation-delay:.2s;opacity:0}.d3{animation-delay:.3s;opacity:0}.d4{animation-delay:.4s;opacity:0}
+@media(max-width:768px){nav{padding:12px 20px}nav ul{display:none}section,.hero,.approach-bg>div,.code-section,.exp-section>div{padding-left:20px;padding-right:20px}.case{grid-template-columns:1fr}.case-visual{height:180px}.approach-grid,.tech-wrap{grid-template-columns:1fr 1fr}.impact-bar{grid-template-columns:repeat(3,1fr)}.edu-grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="grain"></div>
+<nav><div class="logo">kiruthika<span>_</span>v</div><ul><li><a href="#work">Work</a></li><li><a href="#experience">Experience</a></li><li><a href="#approach">Approach</a></li><li><a href="#stack">Stack</a></li><li><a href="#education">Education</a></li><li><a href="#contact">Contact</a></li></ul></nav>
+
+<div class="hero">
+<div class="hero-badge fade d1"><div class="pulse"></div> Open to opportunities</div>
+<h1 class="fade d2">I ship <span class="gradient">AI that runs in the browser</span> — fast, private, and developer-first.</h1>
+<p class="hero-sub fade d3">5+ years taking AI/ML products from zero to production. I build on-device inference pipelines, developer APIs, and the trust frameworks that make AI capabilities feel safe and simple.</p>
+<div class="impact-bar fade d4">
+<div class="impact-item"><div class="impact-num">5+</div><div class="impact-label">Years shipping AI</div></div>
+<div class="impact-item"><div class="impact-num">$8.6M</div><div class="impact-label">Business impact</div></div>
+<div class="impact-item"><div class="impact-num">4,800</div><div class="impact-label">Platform MAU</div></div>
+<div class="impact-item"><div class="impact-num">3x</div><div class="impact-label">Inference speedup</div></div>
+<div class="impact-item"><div class="impact-num">93%</div><div class="impact-label">Model accuracy</div></div>
+</div></div>
+
+<!-- CASE STUDIES -->
+<section id="work">
+<div class="section-chip">Selected work</div>
+<h2 class="section-title">Four problems I solved.</h2>
+<p class="section-desc">Not demos — production systems that real developers integrated, real users trusted, and real businesses measured.</p>
+<div class="case-stack">
+<div class="case"><div class="case-visual"><div class="case-tag tag-blue">ON-DEVICE ML</div><svg width="220" height="160" viewBox="0 0 220 160"><rect x="35" y="15" width="150" height="110" rx="10" fill="none" stroke="#3b82f6" stroke-width="0.6" opacity="0.3"/><rect x="50" y="30" width="50" height="28" rx="5" fill="#3b82f6" opacity="0.1"/><text x="75" y="48" font-size="9" fill="#3b82f6" text-anchor="middle" font-family="monospace">CPU</text><rect x="115" y="30" width="50" height="28" rx="5" fill="#22c55e" opacity="0.1"/><text x="140" y="48" font-size="9" fill="#22c55e" text-anchor="middle" font-family="monospace">GPU</text><rect x="50" y="70" width="115" height="28" rx="5" fill="#a855f7" opacity="0.08"/><text x="107" y="88" font-size="9" fill="#a855f7" text-anchor="middle" font-family="monospace">AI Accelerator</text><line x1="110" y1="105" x2="110" y2="125" stroke="#3b82f6" stroke-width="0.5" opacity="0.4"/><circle cx="110" cy="132" r="5" fill="#3b82f6" opacity="0.15"/><text x="110" y="150" font-size="8" fill="#7a7a86" text-anchor="middle" font-family="monospace">smart router</text></svg></div><div class="case-body"><h3>Hardware-aware inference pipeline & JavaScript developer APIs</h3><p>ML inference was consuming 40%+ CPU, freezing the UI during peak hours. I profiled execution across CPU/GPU paths, built an adaptive resource governor that kept inference under 200ms at 15% CPU utilization, and designed JavaScript APIs so developers could add writing assistance, translation, and document analysis without touching model internals.</p><div class="case-metrics"><div class="m m-blue"><strong>3x</strong><span>Inference speed</span></div><div class="m m-green"><strong>84%</strong><span>Dev adoption</span></div><div class="m m-amber"><strong>0→140</strong><span>API integrations</span></div><div class="m m-purple"><strong>$4.2M</strong><span>Downstream impact</span></div></div></div></div>
+
+<div class="case"><div class="case-visual"><div class="case-tag tag-green">ARCHITECTURE</div><svg width="220" height="160" viewBox="0 0 220 160"><rect x="15" y="40" width="65" height="50" rx="6" fill="#22c55e" opacity="0.08" stroke="#22c55e" stroke-width="0.5"/><text x="47" y="63" font-size="8" fill="#7a7a86" text-anchor="middle" font-family="monospace">monolith</text><text x="47" y="78" font-size="8" fill="#ef4444" text-anchor="middle" font-family="monospace">6hr deploy</text><text x="97" y="68" font-size="16" fill="#3b82f6" font-family="monospace">→</text><rect x="115" y="20" width="42" height="25" rx="4" fill="#3b82f6" opacity="0.1" stroke="#3b82f6" stroke-width="0.4"/><rect x="165" y="20" width="42" height="25" rx="4" fill="#3b82f6" opacity="0.1" stroke="#3b82f6" stroke-width="0.4"/><rect x="115" y="55" width="42" height="25" rx="4" fill="#3b82f6" opacity="0.1" stroke="#3b82f6" stroke-width="0.4"/><rect x="165" y="55" width="42" height="25" rx="4" fill="#3b82f6" opacity="0.1" stroke="#3b82f6" stroke-width="0.4"/><rect x="115" y="90" width="92" height="25" rx="4" fill="#a855f7" opacity="0.08" stroke="#a855f7" stroke-width="0.4"/><text x="161" y="106" font-size="8" fill="#a855f7" text-anchor="middle" font-family="monospace">event bus</text><text x="161" y="135" font-size="9" fill="#22c55e" text-anchor="middle" font-family="monospace">22min deploy</text><text x="161" y="150" font-size="9" fill="#22c55e" text-anchor="middle" font-family="monospace">zero downtime</text></svg></div><div class="case-body"><h3>Monolith → event-driven microservices at 2.8M requests/month</h3><p>Led the highest-impact initiative of my career: migrating from monolithic Python/Django to event-driven microservices with hardware-aware inference routing. Built a resource scheduler that profiled CPU/GPU/memory before dispatching jobs. Absorbed a 3x traffic spike with zero downtime.</p><div class="case-metrics"><div class="m m-green"><strong>22 min</strong><span>Deploy (was 6hr)</span></div><div class="m m-blue"><strong>$8.6M</strong><span>Value driven</span></div><div class="m m-purple"><strong>1.2K→4.8K</strong><span>MAU growth</span></div></div></div></div>
+
+<div class="case"><div class="case-visual"><div class="case-tag tag-amber">LLM + CV</div><svg width="220" height="160" viewBox="0 0 220 160"><rect x="20" y="25" width="70" height="45" rx="6" fill="none" stroke="#f59e0b" stroke-width="0.5" opacity="0.4"/><text x="55" y="44" font-size="8" fill="#7a7a86" text-anchor="middle" font-family="monospace">PDF / scan</text><text x="55" y="60" font-size="8" fill="#7a7a86" text-anchor="middle" font-family="monospace">image input</text><text x="107" y="50" font-size="14" fill="#3b82f6" font-family="monospace">→</text><rect x="125" y="25" width="75" height="45" rx="6" fill="#3b82f6" opacity="0.06" stroke="#3b82f6" stroke-width="0.5"/><text x="162" y="44" font-size="8" fill="#3b82f6" text-anchor="middle" font-family="monospace">LLM + CV</text><text x="162" y="60" font-size="8" fill="#3b82f6" text-anchor="middle" font-family="monospace">on-device</text><line x1="162" y1="75" x2="162" y2="95" stroke="#7a7a86" stroke-width="0.5"/><rect x="115" y="100" width="95" height="35" rx="6" fill="#22c55e" opacity="0.06" stroke="#22c55e" stroke-width="0.5"/><text x="162" y="122" font-size="9" fill="#22c55e" text-anchor="middle" font-family="monospace">{ structured }</text><text x="55" y="100" font-size="9" fill="#f59e0b" font-family="monospace">93%</text><text x="55" y="115" font-size="8" fill="#7a7a86" font-family="monospace">accuracy</text><text x="55" y="135" font-size="8" fill="#7a7a86" font-family="monospace">0 server calls</text></svg></div><div class="case-body"><h3>Browser-based LLM document intelligence — on-device, zero server calls</h3><p>Prototyped an entirely on-device LLM + computer vision pipeline processing documents in-browser. Managed the full model lifecycle — download, versioning, removal — within device storage and memory constraints. Built user-facing controls for privacy.</p><div class="case-metrics"><div class="m m-amber"><strong>93%</strong><span>Accuracy</span></div><div class="m m-green"><strong>2.5 hr</strong><span>Saved per task</span></div><div class="m m-blue"><strong>40%</strong><span>Cost reduction</span></div></div></div></div>
+
+<div class="case"><div class="case-visual"><div class="case-tag tag-red">DEV TRUST</div><svg width="220" height="160" viewBox="0 0 220 160"><rect x="30" y="20" width="160" height="35" rx="6" fill="none" stroke="#ef4444" stroke-width="0.5" opacity="0.3"/><text x="110" y="42" font-size="9" fill="#ef4444" text-anchor="middle" font-family="monospace">43% couldn't trace outputs</text><line x1="110" y1="60" x2="110" y2="75" stroke="#7a7a86" stroke-width="0.5"/><rect x="30" y="80" width="75" height="30" rx="6" fill="#22c55e" opacity="0.06" stroke="#22c55e" stroke-width="0.5"/><text x="67" y="99" font-size="8" fill="#22c55e" text-anchor="middle" font-family="monospace">explainability</text><rect x="115" y="80" width="75" height="30" rx="6" fill="#3b82f6" opacity="0.06" stroke="#3b82f6" stroke-width="0.5"/><text x="152" y="99" font-size="8" fill="#3b82f6" text-anchor="middle" font-family="monospace">permissions</text><text x="110" y="135" font-size="10" fill="#22c55e" text-anchor="middle" font-family="monospace">NPS: +18 → +47</text><text x="110" y="150" font-size="9" fill="#7a7a86" text-anchor="middle" font-family="monospace">debug: 2.3hr → 18min</text></svg></div><div class="case-body"><h3>The AI trust gap: permissions, explainability, and developer confidence</h3><p>User research revealed 43% of developers couldn't interpret model confidence scores. Designed a permission framework with role-based controls, shipped an explainability overlay, and built a browser-based inference debugger that became the #1 developer tool within 4 months.</p><div class="case-metrics"><div class="m m-green"><strong>+18→+47</strong><span>NPS lift</span></div><div class="m m-blue"><strong>2.3hr→18m</strong><span>Debug time</span></div><div class="m m-purple"><strong>#1</strong><span>Dev tool adopted</span></div><div class="m m-amber"><strong>61%</strong><span>Fewer tickets</span></div></div></div></div>
+</div></section>
+
+<!-- EXPERIENCE TIMELINE -->
+<div class="exp-section" id="experience"><div>
+<div class="section-chip">Experience</div>
+<h2 class="section-title">Where I built this.</h2>
+<p class="section-desc">5+ years of progressive PM ownership — from associate analyst to owning multi-million-dollar AI platform strategy.</p>
+
+<div class="timeline">
+<div class="tl-item active">
+<div class="tl-header">
+<div><span class="tl-title">Product Manager – AI/ML Web Platform & Developer Experience</span> <span class="tl-company">@ FINRA</span></div>
+<span class="tl-date">May 2025 – Dec 2025</span>
+</div>
+<ul class="tl-bullets">
+<li>Took 3 AI capabilities from concept to production (0→1) on a web platform serving 200+ developers — owned model lifecycle management, permission systems, and resource allocation across heterogeneous hardware</li>
+<li>Built adaptive CPU/GPU throttling that solved UI-freezing inference problem — reduced latency by 42%, kept CPU at 15%, zero user complaints post-launch</li>
+<li>Created developer testing tools and an LLM-powered document pipeline via JavaScript APIs — 93% extraction accuracy; killed 2 low-signal features based on telemetry data</li>
+<li>Partnered with research teams to define model quality benchmarks; designed API surface enabling writing assistance and translation features; grew API adoption from 0 to 140 integrations in 7 months</li>
+</ul>
+</div>
+
+<div class="tl-item active">
+<div class="tl-header">
+<div><span class="tl-title">Senior Product Manager – AI Platform & Web Developer Tools</span> <span class="tl-company">@ Cognizant Technology Solutions</span></div>
+<span class="tl-date">Jul 2021 – Aug 2024</span>
+</div>
+<ul class="tl-bullets">
+<li>Owned product strategy for AI web platform processing 2.8M+ requests/month across 12 enterprise clients — shipped 4 major releases; grew MAU from 1,200 to 4,800; drove $8.6M business impact</li>
+<li>Re-architected from monolith to event-driven microservices with hardware-aware inference routing — deployment: 6hr → 22min; absorbed 3x traffic spike with zero downtime</li>
+<li>Designed permission framework and developer sandbox (testing tools, API docs, real-time debugger) — discovered 43% of devs couldn't trace outputs, shipped explainability overlay as #2 roadmap priority</li>
+<li>Ran cross-functional ops across 6 eng squads, 3 analytics teams, Sales, Finance, and execs — delivered 12 strategy presentations; mentored 3 associate PMs (all promoted within 18 months)</li>
+<li>Benchmarked Generative AI model variants (LLM, multi-modal, vision) against production requirements — ran A/B experiments on quality and latency; grew active developer base from 120 to 340; NPS: +18 → +47</li>
+</ul>
+</div>
+
+<div class="tl-item">
+<div class="tl-header">
+<div><span class="tl-title">Associate Product Manager – Web Analytics & AI Developer Tools</span> <span class="tl-company">@ Cognizant Technology Solutions</span></div>
+<span class="tl-date">Jun 2020 – Jul 2021</span>
+</div>
+<ul class="tl-bullets">
+<li>Built Tableau/Power BI dashboards translating ML model outputs into developer-friendly views — identified 3 UX issues causing 61% of support tickets, fixed in one sprint (85/wk → 33/wk)</li>
+<li>Shadowed 20+ engineers during live integration sessions — documented 15 API pain points; synthesized into discovery report that shaped 4 quarterly roadmap features</li>
+<li>Analyzed adoption funnels, prepared exec presentations on growth opportunities, positioned AI features for developer segments — improved onboarding completion from 54% to 78%</li>
+</ul>
+</div>
+</div>
+</div></div>
+
+<!-- CODE -->
+<div class="code-section"><div class="code-block">
+<span class="c">// How I think about shipping AI in the browser</span><br><br>
+<span class="k">const</span> <span class="f">shipWebAI</span> = <span class="k">async</span> (model, device, user) => {<br>
+&nbsp;&nbsp;<span class="c">// 1. Profile hardware. Not all devices are equal.</span><br>
+&nbsp;&nbsp;<span class="k">const</span> hw = <span class="k">await</span> <span class="f">profileDevice</span>(device);<br><br>
+&nbsp;&nbsp;<span class="c">// 2. Route to the fastest available path.</span><br>
+&nbsp;&nbsp;<span class="k">const</span> engine = hw.gpu ? <span class="s">'webgpu'</span> : hw.wasm ? <span class="s">'wasm'</span> : <span class="s">'cpu-fallback'</span>;<br><br>
+&nbsp;&nbsp;<span class="c">// 3. Never freeze the UI. Ever.</span><br>
+&nbsp;&nbsp;<span class="k">const</span> governor = { maxCPU: <span class="n">0.15</span>, maxMemory: <span class="s">'500mb'</span>, timeout: <span class="n">200</span> };<br><br>
+&nbsp;&nbsp;<span class="c">// 4. Give developers a simple API. Hide the complexity.</span><br>
+&nbsp;&nbsp;<span class="k">return</span> <span class="f">createAPI</span>({ model, engine, governor,<br>
+&nbsp;&nbsp;&nbsp;&nbsp;permissions: user.trustLevel,<br>
+&nbsp;&nbsp;&nbsp;&nbsp;onDegraded: () => <span class="f">fallbackGracefully</span>()<br>
+&nbsp;&nbsp;});<br>
+};</div></div>
+
+<!-- APPROACH -->
+<div class="approach-bg" id="approach"><div>
+<div class="section-chip">How I work</div>
+<h2 class="section-title">Three principles I don't compromise on.</h2>
+<p class="section-desc">After 5 years shipping AI platforms, these separate products that ship from products that stall.</p>
+<div class="approach-grid">
+<div class="a-card" data-num="01"><h3>Break ambiguity into specs</h3><p>"Make the AI faster" isn't a spec. "P95 latency from 800ms to 200ms on devices with less than 4GB RAM by routing to WASM-CPU and batching requests" is. I turn vague goals into acceptance criteria engineers can execute against.</p></div>
+<div class="a-card" data-num="02"><h3>Build trust before features</h3><p>Users won't adopt AI they can't understand. Every platform I've shipped includes permission controls, explainability, and resource transparency. If 43% of users can't trace the output, the feature doesn't exist yet.</p></div>
+<div class="a-card" data-num="03"><h3>Let data kill your darlings</h3><p>I killed 2 exec-sponsored features at FINRA because telemetry showed zero adoption signal. I shipped the model profiler nobody asked for because logs showed engineers wasted 2.3 hours per investigation. Data makes the roadmap.</p></div>
+</div></div></div>
+
+<!-- TECH -->
+<section id="stack">
+<div class="section-chip">Technical fluency</div>
+<h2 class="section-title">I read the inference profiler and the product brief.</h2>
+<div class="tech-wrap">
+<div class="t-pill"><div class="t-name">On-Device ML</div><div class="t-cat">inference</div></div>
+<div class="t-pill"><div class="t-name">LLMs</div><div class="t-cat">generative ai</div></div>
+<div class="t-pill"><div class="t-name">Multi-Modal</div><div class="t-cat">generative ai</div></div>
+<div class="t-pill"><div class="t-name">Vision Models</div><div class="t-cat">generative ai</div></div>
+<div class="t-pill"><div class="t-name">WebNN</div><div class="t-cat">web ai</div></div>
+<div class="t-pill"><div class="t-name">JavaScript APIs</div><div class="t-cat">web platform</div></div>
+<div class="t-pill"><div class="t-name">CPU/GPU Routing</div><div class="t-cat">hardware</div></div>
+<div class="t-pill"><div class="t-name">AI Accelerators</div><div class="t-cat">hardware</div></div>
+<div class="t-pill"><div class="t-name">Model Lifecycle</div><div class="t-cat">ml ops</div></div>
+<div class="t-pill"><div class="t-name">Finetuning</div><div class="t-cat">ml ops</div></div>
+<div class="t-pill"><div class="t-name">Python / SQL</div><div class="t-cat">analytics</div></div>
+<div class="t-pill"><div class="t-name">Tableau</div><div class="t-cat">analytics</div></div>
+<div class="t-pill"><div class="t-name">A/B Testing</div><div class="t-cat">product</div></div>
+<div class="t-pill"><div class="t-name">Microservices</div><div class="t-cat">architecture</div></div>
+<div class="t-pill"><div class="t-name">Permission Design</div><div class="t-cat">trust</div></div>
+<div class="t-pill"><div class="t-name">Dev Tooling</div><div class="t-cat">dx</div></div>
+</div></section>
+
+<!-- EDUCATION -->
+<section id="education">
+<div class="section-chip">Education & certifications</div>
+<h2 class="section-title">The foundation.</h2>
+
+<div class="edu-grid">
+<div class="edu-card">
+<div class="edu-school">University of Denver</div>
+<div class="edu-degree">M.S. Information Technology</div>
+<div class="edu-meta"><span class="edu-gpa">3.97 / 4.0</span><span class="edu-date">Aug 2024 – May 2026</span></div>
+</div>
+<div class="edu-card">
+<div class="edu-school">Anna University</div>
+<div class="edu-degree">B.E. Computer Science</div>
+<div class="edu-meta"><span class="edu-gpa">3.8 / 4.0</span><span class="edu-date">Aug 2017 – May 2021</span></div>
+</div>
+</div>
+
+<div class="cert-row">
+<span class="cert-pill">Salesforce AI Associate</span>
+<span class="cert-pill">AWS Cloud Practitioner</span>
+<span class="cert-pill">Salesforce Admin (ADM 201)</span>
+<span class="cert-pill">Salesforce App Builder</span>
+<span class="cert-pill">GitLab CI/CD</span>
+<span class="cert-pill">Pega System Architect</span>
+</div>
+</section>
+
+<!-- CONTACT -->
+<div class="contact" id="contact">
+<h2>Let's build <span class="gradient">Web AI</span><br>that developers love.</h2>
+<p style="color:var(--text-muted);margin-top:8px;font-weight:300;position:relative">Open to Kirkland, WA.</p>
+<div class="contact-links">
+<a href="mailto:kiruthikavenkat2704@gmail.com">kiruthikavenkat2704@gmail.com</a>
+<a href="tel:+17208135590">(720) 813-5590</a>
+</div></div>
+
+<footer>&copy; 2026 Kiruthika Venkatesan</footer>
+</body></html>
